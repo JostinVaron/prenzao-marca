@@ -1,4 +1,4 @@
-"""Especímenes y medidas para la auditoría de minúsculas (Prenzao v2.100).
+"""Especímenes y medidas para la auditoría de minúsculas (versión leída de cada fuente).
 
 Uso (desde la raíz del repo):
     python3 tipografia/herramienta/auditoria/especimenes_auditoria.py
@@ -60,6 +60,7 @@ class Estilo:
         self.cmap = self.tt.getBestCmap()
         self.upm = self.tt['head'].unitsPerEm
         self.xh = self.medir('x')['yMax']
+        self.version = self.tt['name'].getDebugName(5).replace('Version ', '')
 
     def gname(self, ch):
         return self.cmap[ord(ch)]
@@ -124,7 +125,7 @@ def hoja_minusculas(e):
     im = Image.new('RGB', (W, H), CREMA); d = ImageDraw.Draw(im)
     f = ImageFont.truetype(e.path, int(e.upm * s))
     lf = label_font(13); tf = label_font(26)
-    d.text((20, 20), f'Prenzao {e.nombre} v2.100 · minúsculas · {e.upm} u/em · 1 px = {1/s:.2f} u', font=tf, fill=ESPRESSO)
+    d.text((20, 20), f'Prenzao {e.nombre} v{e.version} · minúsculas · {e.upm} u/em · 1 px = {1/s:.2f} u', font=tf, fill=ESPRESSO)
     for i, c in enumerate(MINUS):
         cx = 20 + (i % cols) * cw; cy = 70 + (i // cols) * ch_
         base = cy + 50 + TECHO * s
@@ -142,7 +143,7 @@ def hoja_minusculas(e):
 def hoja_palabras(e):
     W = 2000; im = Image.new('RGB', (W, 120 + 3 * len(PALABRAS) * 70), CREMA); d = ImageDraw.Draw(im)
     tf = label_font(26)
-    d.text((20, 20), f'Prenzao {e.nombre} v2.100 · palabras y espaciado', font=tf, fill=ESPRESSO)
+    d.text((20, 20), f'Prenzao {e.nombre} v{e.version} · palabras y espaciado', font=tf, fill=ESPRESSO)
     y = 90
     for px in (72, 40, 20):
         f = ImageFont.truetype(e.path, px)
@@ -191,7 +192,7 @@ def hoja_grupo(estilos, letras):
 
 def medidas(estilos):
     hoy = datetime.date.today().isoformat()
-    L = [f'# Medidas de las minúsculas · Prenzao v2.100 · {hoy}', '',
+    L = [f'# Medidas de las minúsculas · ' + ', '.join(f'{e.nombre} v{e.version}' for e in estilos) + f' · {hoy}', '',
          'Medidas por código (CONFIRMADAS el día de arriba) sobre los OTF de `tipografia/fuentes/`. Unidades de fuente: 1000 u por em.',
          'Regenerar: `python3 tipografia/herramienta/auditoria/especimenes_auditoria.py`.', '',
          '- **avance / LSB / RSB**: ancho del glifo y márgenes izquierdo y derecho.',

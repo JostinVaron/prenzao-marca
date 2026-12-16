@@ -1,4 +1,6 @@
-# Familia tipográfica Prenzao v2.100 (11-dic-2026)
+# Familia tipográfica Prenzao v2.100 (11-dic-2026) · Bold v2.200 (16-dic-2026)
+
+> **Bold v2.200 (16-dic-2026):** las 27 minúsculas (a–z y ñ) son las aprobadas por Jostin en las rondas 1 a 6 del Sistema C. Los acentuados á é í ó ú ü se reconstruyeron sobre las nuevas bases y están **sin aprobar**. Se quitaron los 3366 pares de kerning que tocaban esas 33 letras; quedan 5427 pares entre mayúsculas, cifras y signos. Las mayúsculas, cifras y signos son idénticos a la v2.100 (comprobado glifo por glifo). La v2.100 de Bold está en `tipografia/historico/fuentes_v2.100/`. Lo que dice abajo sobre las minúsculas de Bold es de la v2.100.
 
 | Estilo | Archivo | Para qué | Tamaño |
 |---|---|---|---|

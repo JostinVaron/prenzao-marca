@@ -33,9 +33,9 @@ Criterios que Jostin dio para la letra y la marca:
 | Logo B (v3) | Elegido por Jostin el 11-dic-2026 como opción final. Ver `logo/` |
 | Paleta | Oficial: 5 colores con Pantone, CMYK y HEX. Ver `color/` |
 | Prenzao Bold, mayúsculas | Aprobada |
-| Prenzao Bold, minúsculas | Generadas por código, **sin aprobar**; hay que rehacerlas mejor |
+| Prenzao Bold, minúsculas | Las 27 (a–z y ñ) aprobadas por Jostin en 6 rondas y metidas en la v2.200 el 16-dic. Acentos á é í ó ú ü **provisionales, sin aprobar** |
 | Prenzao Regular y Sans | **Sin aprobar** |
-| Kerning | Automático, sin revisión par por par |
+| Kerning | Bold: solo entre mayúsculas, cifras y signos; los pares con minúsculas se quitaron en la v2.200 porque eran de las formas viejas. Regular y Sans: automático, sin revisión |
 | Licencia de la fuente | Pendiente |
 | PDF de imprenta | Preflight por código 12/12 OK, sin certificar PDF/X-4 |
 
@@ -79,6 +79,6 @@ Tokens listos para usar: `color/paleta.json` y `color/paleta.css`.
 ## Cómo usar este repo si eres una IA
 1. Lee este README, luego `normas/Guia_Diseno_Prenzao_2026-12-16.md` como lista de chequeo.
 2. Usa solo la paleta de `color/` y el logo de `logo/`.
-3. Para texto, usa la familia Prenzao de `tipografia/fuentes/`. Recuerda que solo las mayúsculas de Bold están aprobadas; nunca la reemplaces con otra fuente.
+3. Para texto, usa la familia Prenzao de `tipografia/fuentes/`. Recuerda que en Bold solo las mayúsculas y las 27 minúsculas sin acento están aprobadas; nunca la reemplaces con otra fuente.
 4. Marca cada cifra como medida, estimada o supuesta. No digas "cumple" sin haberlo medido.
 5. Entrega borradores con lo que decidiste y por qué, para que Jostin los audite.
