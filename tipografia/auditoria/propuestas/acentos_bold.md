@@ -1,6 +1,6 @@
 # Propuesta para auditar · acentos de minúscula de Prenzao Bold (16-dic-2026)
 
-**Decide:** Jostin. Nada de esto está aprobado.
+**Decidido por Jostin el 16-dic-2026: opción B.** La opción B ya está en `tipografia/fuentes/Prenzao-Bold.otf` y `.ttf`.
 
 Hoja: `tipografia/especimenes/auditoria/propuesta_acentos_bold.png`
 
@@ -8,8 +8,8 @@ En las dos opciones la letra de abajo es copia exacta de la minúscula aprobada 
 
 | Opción | Tilde (á é í ó ú) | Diéresis (ü) | Archivo |
 |---|---|---|---|
-| A · en el repo hoy | La que propuso la otra IA: fina e inclinada, 149 × 172 | Dos puntos redondos de 144 × 136 | `tipografia/fuentes/Prenzao-Bold.otf` |
-| B | Copia exacta de la tilde de Á, en gota, 153 × 171 | Copia exacta de los puntos de Ü, gota pequeña 128 × 181 | `propuestas/Prenzao-Bold_acentos_B.otf` |
+| A | La que propuso la otra IA: fina e inclinada, 149 × 172 | Dos puntos redondos de 144 × 136 | (descartada) |
+| B | Copia exacta de la tilde de Á, en gota, 153 × 171 | Copia exacta de los puntos de Ü, gota pequeña 128 × 181 | `tipografia/fuentes/Prenzao-Bold.otf` |
 
 Lo que pesa al decidir:
 - B repite exactamente la marca de las mayúsculas, así que la familia usa una sola tilde y una sola diéresis. A trae una marca nueva que no existe en ninguna otra parte de la marca.
@@ -18,6 +18,6 @@ Lo que pesa al decidir:
 
 | # | Letra | Decisión de Jostin | Nota de Jostin |
 |---|---|---|---|
-| 1 | Tilde á é í ó ú: A o B | | |
-| 2 | Diéresis ü: A o B | | |
+| 1 | Tilde á é í ó ú: A o B | B | |
+| 2 | Diéresis ü: A o B | B | |
 | 3 | Altura de la marca (pie en y 536) | | |

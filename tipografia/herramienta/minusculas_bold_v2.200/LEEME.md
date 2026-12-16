@@ -19,7 +19,7 @@ Las 27 minúsculas (a–z y ñ) que Jostin aprobó en las rondas 1 a 6 del Siste
 - Los acentuados del kit **no** estaban armados sobre las bases aprobadas: su a, e, o, u e ı eran otras (avance y contraforma distintos; contraforma 128 × 181 en vez de 116 × 164). Se rehicieron con `acentos.py` como copia exacta de la base aprobada más la marca del kit. La ı sin punto pasó de la v2.100 al asta de la i aprobada.
 
 ## Pendiente y para auditar
-- Tilde y diéresis de minúscula: ver `tipografia/auditoria/propuestas/acentos_bold.md`. **No están aprobadas.**
+- Tilde y diéresis de minúscula: Jostin eligió la opción B el 16-dic (copias de Á y Ü). Ver `tipografia/auditoria/propuestas/acentos_bold.md`.
 - Kerning con minúsculas: se quitó (3407 pares, incluida la ı). Hay que proponer uno nuevo.
 - j tiene margen izquierdo −28: puede chocar con la letra anterior.
 - Los contornos enteros del OTF dejan saltos de curvatura (G2) de hasta 5,1 × 10⁻³ en la e, por encima de la norma de 0,001 × 10⁻³; los decimales del JSON cumplen. La bajada de las descendentes queda en −239 en vez de −238,67.
