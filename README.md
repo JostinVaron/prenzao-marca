@@ -64,7 +64,7 @@ Tokens listos para usar: `color/paleta.json` y `color/paleta.css`.
 |---|---|
 | `logo/` | Logo B en SVG: las 4 combinaciones y la forma sola a una tinta; documento del logo v3; `maestros/` (SVG maestros naranja y espresso, PNG, láminas) y `fabricacion/` (DXF y STL) |
 | `color/` | Paleta oficial en JSON y CSS |
-| `tipografia/` | Familia Prenzao v2.100: `fuentes/` (Bold, Regular y Sans en OTF y TTF), `especimenes/`, normas de construcción v0.13 vigentes y `historico/` con la v0.12 |
+| `tipografia/` | Familia Prenzao v2.100: `fuentes/` (Bold, Regular y Sans en OTF y TTF), `especimenes/`, normas de construcción v0.13 vigentes y `historico/` con la v0.12. Para cerrar la tipografía: `BRIEF_TIPOGRAFIA.md`, `AUDITORIA_PLANTILLA.md`, `auditoria/` (medidas y rondas) y `especimenes/auditoria/` |
 | `normas/` | Guía de diseño para auditar piezas (16-dic-2026) |
 | `imprenta/` | Especificaciones de imprenta; `pdf/` con los 11 PDF del logo y la carta de verificación de color A4 |
 | `referencias/` | Investigación de marca con fuentes y direcciones rechazadas |
