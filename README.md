@@ -62,11 +62,11 @@ Tokens listos para usar: `color/paleta.json` y `color/paleta.css`.
 ## Mapa del repositorio
 | Carpeta | Contenido |
 |---|---|
-| `logo/` | Logo B en SVG: las 4 combinaciones y la forma sola a una tinta; documento del logo v3 |
+| `logo/` | Logo B en SVG: las 4 combinaciones y la forma sola a una tinta; documento del logo v3; `maestros/` (SVG maestros naranja y espresso, PNG, láminas) y `fabricacion/` (DXF y STL) |
 | `color/` | Paleta oficial en JSON y CSS |
-| `tipografia/` | Documento de la familia Prenzao v2.100; `historico/` con las normas de construcción v0.12 (desactualizadas, sirven como historial) |
+| `tipografia/` | Familia Prenzao v2.100: `fuentes/` (Bold, Regular y Sans en OTF y TTF), `especimenes/`, normas de construcción v0.13 vigentes y `historico/` con la v0.12 |
 | `normas/` | Guía de diseño para auditar piezas (16-dic-2026) |
-| `imprenta/` | Especificaciones de imprenta, tintas y verificación de color |
+| `imprenta/` | Especificaciones de imprenta; `pdf/` con los 11 PDF del logo y la carta de verificación de color A4 |
 | `referencias/` | Investigación de marca con fuentes y direcciones rechazadas |
 | `FALTANTES.md` | Lo que todavía no está aquí y dónde está |
 
@@ -74,11 +74,11 @@ Tokens listos para usar: `color/paleta.json` y `color/paleta.css`.
 - Los documentos de `normas/`, `logo/`, `tipografia/` e `imprenta/` se copiaron tal cual del proyecto de trabajo. Las rutas que mencionan (`~/Prenzao_Bold_Kit/...`) son del PC de Jostin, no de este repo.
 - `tipografia/Familia_Prenzao_v1.300_2026-12-11.md` conserva su nombre original, pero su contenido es la **v2.100** vigente.
 - Los SVG del logo se generaron a partir del trazado exacto de los SVG oficiales de combinación 1, 2 y 4; la combinación 3 usa el mismo trazado con los colores de la tabla de imprenta (mismo `viewBox` 2993,03 × 2760,42 y la misma ruta); solo se quitaron los metadatos. La forma sola sin fondo es ese mismo trazado, sin la zona de respeto.
-- Los SVG maestros, las fuentes OTF/TTF y los PDF de imprenta están en el PC de Jostin; ver `FALTANTES.md`.
+- Lo poco que falta (informes de Font Bakery y código de la familia v2.1) está en `FALTANTES.md`.
 
 ## Cómo usar este repo si eres una IA
 1. Lee este README, luego `normas/Guia_Diseno_Prenzao_2026-12-16.md` como lista de chequeo.
 2. Usa solo la paleta de `color/` y el logo de `logo/`.
-3. Para texto, usa la familia Prenzao cuando esté disponible; mientras no esté aquí, dilo en vez de reemplazarla con otra fuente.
+3. Para texto, usa la familia Prenzao de `tipografia/fuentes/`. Recuerda que solo las mayúsculas de Bold están aprobadas; nunca la reemplaces con otra fuente.
 4. Marca cada cifra como medida, estimada o supuesta. No digas "cumple" sin haberlo medido.
 5. Entrega borradores con lo que decidiste y por qué, para que Jostin los audite.
