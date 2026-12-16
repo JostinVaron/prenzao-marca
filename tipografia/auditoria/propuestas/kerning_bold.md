@@ -1,5 +1,7 @@
 # Propuesta para auditar · kerning de minúsculas de Prenzao Bold v2.200 (16-dic-2026)
 
+> **Reemplazada (16-dic-2026):** esta propuesta quedó sin efecto. La vigente es `pulido_bold.md` (pulido + espaciado + kerning medido con el método IBO).
+
 **Decide:** Jostin. No está en la fuente oficial: `tipografia/fuentes/Prenzao-Bold.otf` sigue sin kerning de minúsculas.
 
 - Hoja: `tipografia/especimenes/auditoria/propuesta_kerning_bold.png` (arriba sin kerning, abajo con la propuesta).
