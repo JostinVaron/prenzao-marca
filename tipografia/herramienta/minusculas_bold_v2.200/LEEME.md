@@ -24,3 +24,4 @@ Las 27 minúsculas (a–z y ñ) que Jostin aprobó en las rondas 1 a 6 del Siste
 - j tiene margen izquierdo −28: puede chocar con la letra anterior.
 - Los contornos enteros del OTF dejan saltos de curvatura (G2) de hasta 5,1 × 10⁻³ en la e, por encima de la norma de 0,001 × 10⁻³; los decimales del JSON cumplen. La bajada de las descendentes queda en −239 en vez de −238,67.
 - Rebase óptico: c e o s llevan −8 abajo y +8 arriba; b d p q no lo llevan en la panza (b toca −4, p y q tocan 465).
+- Kerning de minúsculas: propuesta en `tipografia/auditoria/propuestas/kerning_bold.md`, pendiente de Jostin.
