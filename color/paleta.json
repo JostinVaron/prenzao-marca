@@ -1,0 +1,21 @@
+{
+  "_nota": "Paleta oficial de Prenzao. Valores copiados de imprenta/Imprenta_Prenzao_2026-12-11.md (tabla de color) y del estado de marca del 2026-12-16. No agregar colores: lo decide Jostin.",
+  "protagonistas": ["naranja_brasa", "espresso_tostado"],
+  "fondo": "crema_ajo",
+  "apoyo": ["dorado_plancha"],
+  "acento": ["verde_cilantro"],
+  "colores": {
+    "naranja_brasa":    {"nombre": "Naranja Brasa",    "hex": "#E35205", "pantone": "166 C",  "cmyk": "C0 M76 Y100 K0", "uso": "marca, rellenos, títulos grandes"},
+    "espresso_tostado": {"nombre": "Espresso Tostado", "hex": "#382F2D", "pantone": "412 C",  "cmyk": "C45 M55 Y55 K85 (masas); texto en K100", "uso": "letras y texto"},
+    "crema_ajo":        {"nombre": "Crema Ajo",        "hex": "#EFDBB2", "hex_pantalla": "#F7F0E2", "pantone": "7506 C", "cmyk": "C0 M7 Y26 K0", "uso": "fondo"},
+    "dorado_plancha":   {"nombre": "Dorado Plancha",   "hex": "#F2A900", "pantone": "130 C",  "cmyk": "C0 M32 Y100 K0", "uso": "apoyo y precios"},
+    "verde_cilantro":   {"nombre": "Verde Cilantro",   "hex": "#00843D", "pantone": "348 C",  "cmyk": "C96 M0 Y100 K12", "uso": "solo acento"}
+  },
+  "combinaciones_logo": [
+    {"id": 1, "fondo": "naranja_brasa",    "logo": "crema_ajo"},
+    {"id": 2, "fondo": "espresso_tostado", "logo": "crema_ajo"},
+    {"id": 3, "fondo": "dorado_plancha",   "logo": "espresso_tostado"},
+    {"id": 4, "fondo": "crema_ajo",        "logo": "naranja_brasa"}
+  ],
+  "prohibido": "Nunca colores ajenos a esta paleta, ni rojo (Normas v0.12 §0 y estado de marca 2026-12-16)."
+}
