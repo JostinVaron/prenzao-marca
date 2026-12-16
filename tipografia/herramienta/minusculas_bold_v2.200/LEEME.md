@@ -5,6 +5,8 @@ Las 27 minúsculas (a–z y ñ) que Jostin aprobó en las rondas 1 a 6 del Siste
 ## Qué hay aquí
 - `fuente_flotante_kit.json`: los contornos con coordenadas decimales tal como los entregó la otra IA (sin la fuente embebida). Es la fuente exacta: el OTF redondea a enteros.
 - `integrar.py`: cómo se hizo la v2.200 a partir del OTF del kit y del TTF v2.100.
+- `acentos.py`: rehace á é í ó ú ü y ı como copia exacta de la base aprobada más una marca (`kit` o `mayus`), centrada sobre la tinta de la base y con el pie en y 536.
+- `hoja_acentos.py`: la hoja de comparación de acentos.
 
 ## Comprobado por código el 16-dic-2026
 - Mismos 136 glifos, mismo orden y mismo cmap que la v2.100.
@@ -14,9 +16,11 @@ Las 27 minúsculas (a–z y ñ) que Jostin aprobó en las rondas 1 a 6 del Siste
 - p y q: el contorno exterior es el espejo de b (diferencia máxima 1 u por redondeo); la contraforma en gota no se voltea, conserva la punta hacia arriba.
 - La conversión a TTF (cu2qu, error 1 u) reproduce exactamente los glifos que ya estaban en el TTF v2.100.
 
+- Los acentuados del kit **no** estaban armados sobre las bases aprobadas: su a, e, o, u e ı eran otras (avance y contraforma distintos; contraforma 128 × 181 en vez de 116 × 164). Se rehicieron con `acentos.py` como copia exacta de la base aprobada más la marca del kit. La ı sin punto pasó de la v2.100 al asta de la i aprobada.
+
 ## Pendiente y para auditar
-- Acentos á é í ó ú ü: los hizo la otra IA sobre las nuevas bases con una tilde fina inclinada y una diéresis de puntos redondos. **No están aprobados.**
-- Kerning con minúsculas: se quitó. Hay que proponer uno nuevo.
+- Tilde y diéresis de minúscula: ver `tipografia/auditoria/propuestas/acentos_bold.md`. **No están aprobadas.**
+- Kerning con minúsculas: se quitó (3407 pares, incluida la ı). Hay que proponer uno nuevo.
 - j tiene margen izquierdo −28: puede chocar con la letra anterior.
 - Los contornos enteros del OTF dejan saltos de curvatura (G2) de hasta 5,1 × 10⁻³ en la e, por encima de la norma de 0,001 × 10⁻³; los decimales del JSON cumplen. La bajada de las descendentes queda en −239 en vez de −238,67.
 - Rebase óptico: c e o s llevan −8 abajo y +8 arriba; b d p q no lo llevan en la panza (b toca −4, p y q tocan 465).

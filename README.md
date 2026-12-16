@@ -33,7 +33,7 @@ Criterios que Jostin dio para la letra y la marca:
 | Logo B (v3) | Elegido por Jostin el 11-dic-2026 como opción final. Ver `logo/` |
 | Paleta | Oficial: 5 colores con Pantone, CMYK y HEX. Ver `color/` |
 | Prenzao Bold, mayúsculas | Aprobada |
-| Prenzao Bold, minúsculas | Las 27 (a–z y ñ) aprobadas por Jostin en 6 rondas y metidas en la v2.200 el 16-dic. Acentos á é í ó ú ü **provisionales, sin aprobar** |
+| Prenzao Bold, minúsculas | Las 27 (a–z y ñ) aprobadas por Jostin en 6 rondas y metidas en la v2.200 el 16-dic. Acentos á é í ó ú ü sobre las bases aprobadas, con tilde y diéresis **provisionales, sin aprobar** (ver `tipografia/auditoria/propuestas/acentos_bold.md`) |
 | Prenzao Regular y Sans | **Sin aprobar** |
 | Kerning | Bold: solo entre mayúsculas, cifras y signos; los pares con minúsculas se quitaron en la v2.200 porque eran de las formas viejas. Regular y Sans: automático, sin revisión |
 | Licencia de la fuente | Pendiente |
