@@ -1,0 +1,61 @@
+{
+ "pan_arriba": {
+  "estanco": true,
+  "volumen_cm3": 4999.0,
+  "ancho_mm": 1000.0,
+  "alto_mm": 139.5
+ },
+ "P": {
+  "estanco": true,
+  "volumen_cm3": 1560.8,
+  "ancho_mm": 202.9,
+  "alto_mm": 279.0
+ },
+ "R": {
+  "estanco": true,
+  "volumen_cm3": 2154.1,
+  "ancho_mm": 236.7,
+  "alto_mm": 279.0
+ },
+ "E": {
+  "estanco": true,
+  "volumen_cm3": 1790.6,
+  "ancho_mm": 202.9,
+  "alto_mm": 279.0
+ },
+ "N": {
+  "estanco": true,
+  "volumen_cm3": 2294.3,
+  "ancho_mm": 253.6,
+  "alto_mm": 279.0
+ },
+ "Z_pan_abajo": {
+  "estanco": true,
+  "volumen_cm3": 6125.1,
+  "ancho_mm": 1000.0,
+  "alto_mm": 411.1
+ },
+ "A": {
+  "estanco": true,
+  "volumen_cm3": 1752.0,
+  "ancho_mm": 230.4,
+  "alto_mm": 279.0
+ },
+ "O": {
+  "estanco": true,
+  "volumen_cm3": 2111.3,
+  "ancho_mm": 236.7,
+  "alto_mm": 279.0
+ },
+ "gota": {
+  "estanco": true,
+  "volumen_cm3": 336.8,
+  "ancho_mm": 96.1,
+  "alto_mm": 130.8
+ },
+ "_total": {
+  "piezas": 9,
+  "todas_estancas": true,
+  "triangulos": 50164
+ }
+}
