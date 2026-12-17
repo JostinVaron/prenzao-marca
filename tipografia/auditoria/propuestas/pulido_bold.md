@@ -1,6 +1,6 @@
 # Propuesta para auditar · pulido de las minúsculas de Prenzao Bold (16-dic-2026)
 
-**Decide:** Jostin. No está en la fuente oficial: `tipografia/fuentes/Prenzao-Bold.otf` sigue en v2.200 sin cambios.
+**Aprobada por Jostin el 17-dic-2026.** Ya está en la fuente oficial: `tipografia/fuentes/Prenzao-Bold.otf` y `.ttf` v2.201 (la v2.200 quedó en `tipografia/historico/fuentes_v2.200/`). Los archivos `Prenzao-Bold_pulido_propuesta.*` de esta carpeta se dejan solo como registro.
 Reemplaza la propuesta anterior de kerning (`kerning_bold.md`), que ya no vale.
 
 - Hoja antes/después: `tipografia/especimenes/auditoria/pulido_bold_antes_despues.png`

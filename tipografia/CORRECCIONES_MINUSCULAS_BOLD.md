@@ -4,6 +4,8 @@ Este documento es para la IA que dibujó las minúsculas de Prenzao Bold (kit `m
 Claude las revisó y las pulió. Abajo está **qué falló, cuánto y la regla que sale de cada falla**.
 Aplica esas reglas desde el principio en las minúsculas de **Regular** y **Sans**.
 
+El pulido fue aprobado por Jostin el 17-dic-2026: la referencia oficial ya es `tipografia/fuentes/Prenzao-Bold.otf` **v2.201**. Toma las medidas de ahí, no del kit v2.200.
+
 Estado: el pulido es una propuesta que Jostin todavía no ha aprobado. Él decide todo.
 Antes de entregar, lee también `NORMAS_Prenzao_Bold_v0.13.md`, `REGLAS_CONSTRUCCION_MAYUSCULAS.md` y `BRIEF_TIPOGRAFIA.md`.
 

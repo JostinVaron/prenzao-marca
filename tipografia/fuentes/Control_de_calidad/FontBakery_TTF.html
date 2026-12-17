@@ -274,19 +274,19 @@ you're checking.</p>
         <td>0</td>
         <td>0</td>
         <td>0</td>
-        <td>5</td>
+        <td>6</td>
         <td>126</td>
-        <td>10</td>
-        <td>216</td>
+        <td>9</td>
+        <td>213</td>
     </tr>
     <tr>
         <td>0%</td>
         <td>0%</td>
         <td>0%</td>
-        <td>1%</td>
-        <td>35%</td>
+        <td>2%</td>
+        <td>36%</td>
         <td>3%</td>
-        <td>61%</td>
+        <td>60%</td>
     </tr>
 </table>
         
@@ -313,6 +313,181 @@ immediately.
 
 <p>FontBakery version: 1.1.0</p>
         
+            
+                <h2>OpenType Specification Checks</h2>
+<span class='section__emoji'>
+    ⚠️⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩
+</span>
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+    <h3>
+    
+    Make sure all font files have the same version value.
+</h3>
+<div class='check__idlabel'>Check ID: &lt;FontBakeryCheck:opentype/family/equal_font_versions&gt;</div>
+
+
+    <p>Within a family released at the same time, all members of the family should have the same version number in the head table.</p>
+
+
+
+    <ul>
+    
+        
+            <li>Original proposal: <a href="https://github.com/fonttools/fontbakery/issues/4829">https://github.com/fonttools/fontbakery/issues/4829</a></li>
+        
+    
+    </ul>
+
+<div style="background-color:#ee8">
+
+    
+
+</div>
+
+
+    
+        <details>
+            <summary>
+                ⚠️
+                
+                Family Check
+                
+            </summary>
+            <div>
+                <ul>
+                
+                        <li class='details_item'>
+                            <span class='details_indicator'>
+                            ⚠️ WARN
+                            </span>
+
+                            <span class='details_text'>
+                            <p>Version info differs among font files of the same font project.
+These were the version values found:</p>
+<ul>
+<li>Prenzao-Bold.ttf: 2.2010040283203125</li>
+<li>Prenzao-Regular.ttf: 2.100006103515625</li>
+<li>PrenzaoSans-Regular.ttf: 2.100006103515625</li>
+</ul>
+
+                            
+                             [code: mismatch]
+                            
+                            </span>
+                        </li>
+                
+                </ul>
+            </div>
+        </details>
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
             
         
             
@@ -351,6 +526,19 @@ immediately.
 <div class='check__idlabel'>Check ID: &lt;FontBakeryCheck:contour_count&gt;</div>
 
 
+    <p>Visually QAing thousands of glyphs by hand is tiring. Most glyphs can only be constructured in a handful of ways. This means a glyph's contour count will only differ slightly amongst different fonts, e.g a 'g' could either be 2 or 3 contours, depending on whether its double story or single story.</p>
+<p>However, a quotedbl should have 2 contours, unless the font belongs to a display family.</p>
+<p>This check currently does not cover variable fonts because there's plenty of alternative ways of constructing glyphs with multiple outlines for each feature in a VarFont. The expected contour count data for this check is currently optimized for the typical construction of glyphs in static fonts.</p>
+
+
+
+    <ul>
+    
+        
+            <li>Original proposal: <a href="https://github.com/fonttools/fontbakery/issues/4829">https://github.com/fonttools/fontbakery/issues/4829</a></li>
+        
+    
+    </ul>
 
 <div style="background-color:#ee8">
 
@@ -385,17 +573,9 @@ immediately.
 
 - Glyph name: at	Contours detected: 4	Expected: 2
 
-- Glyph name: i	Contours detected: 1	Expected: 2
-
-- Glyph name: j	Contours detected: 1	Expected: 2
-
 - Glyph name: bar	Contours detected: 1	Expected: 2
 
 - Glyph name: at	Contours detected: 4	Expected: 2
-
-- Glyph name: i	Contours detected: 1	Expected: 2
-
-- Glyph name: j	Contours detected: 1	Expected: 2
 
 - Glyph name: numbersign	Contours detected: 1	Expected: 2
 </code></pre>
@@ -554,8 +734,6 @@ immediately.
     
 
     
-
-    
     <h3>
     
     Check there are no overlapping path segments
@@ -563,6 +741,18 @@ immediately.
 <div class='check__idlabel'>Check ID: &lt;FontBakeryCheck:overlapping_path_segments&gt;</div>
 
 
+    <p>Some rasterizers encounter difficulties when rendering glyphs with overlapping path segments.</p>
+<p>A path segment is a section of a path defined by two on-curve points. When two segments share the same coordinates, they are considered overlapping.</p>
+
+
+
+    <ul>
+    
+        
+            <li>Original proposal: <a href="https://github.com/google/fonts/issues/7594#issuecomment-2401909084">https://github.com/google/fonts/issues/7594#issuecomment-2401909084</a></li>
+        
+    
+    </ul>
 
 <div style="background-color:#ee8">
 
