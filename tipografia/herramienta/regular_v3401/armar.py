@@ -37,7 +37,7 @@ for g,v in Rs.items():
     G[g]={'cs':[[C(s) for s in c] for c in v['cs']],'adv':float(hmB[g][0]),'origen':'derivado de Bold v2.201 '+str(v['info'])}
 # 4) tildes: gota pequeña de la Regular, escalada entera a la altura del punto de la i (134)
 m=K['moldes']['gota_pequena_regular']; import os
-TILDE_ALTO=float(os.environ.get('TILDE_ALTO','134')); S=TILDE_ALTO/188
+TILDE_ALTO=float(os.environ.get('TILDE_ALTO','188')); S=TILDE_ALTO/188   # tilde B aprobada 17-dic: gota pequeña entera, sin escalar
 gota=[[C(s[1:]) for s in c['segs']] for c in lib.parse(m['d'])]
 gota=[[tuple((x*S,y*S) for x,y in s) for s in c] for c in gota]   # centrada en (0,0), punta arriba
 def rot(cs,a):
@@ -53,7 +53,7 @@ def poner(cs,cx,y0):
 AGUDO=rot(gota,146.0)          # el mismo giro que la tilde de la Bold (medido: 146°, diferencia 0.25 %)
 GRAVE=esp(AGUDO)
 SEP=float(sys.argv[1]) if len(sys.argv)>1 else 56.3   # mitad de la distancia entre gotas de la diéresis
-Y_MAY=float(os.environ.get('TILDE_Y_MAY',915-134)); Y_MIN=float(os.environ.get('TILDE_Y_MIN',582.67))      # techo de la tilde de la Bold quieto; minúscula en la guía 582.67
+Y_MAY=float(os.environ.get('TILDE_Y_MAY',734)); Y_MIN=float(os.environ.get('TILDE_Y_MIN',536.33))      # como en la Bold: 34 u sobre el techo; minúscula con base en 536.33 (71 u sobre la x)
 G['dotlessi']={'cs':[c for c in G['i']['cs'] if bbox([c])[3]<480],'adv':G['i']['adv'],'origen':'palo de la i'}
 def compuesto(base,marca,nombre):
     b=G[base]; x0,_,x1,_=bbox(b['cs']); cx=(x0+x1)/2; y=Y_MAY if base[0].isupper() else Y_MIN
