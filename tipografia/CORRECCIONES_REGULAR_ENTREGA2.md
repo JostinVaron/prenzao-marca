@@ -47,7 +47,7 @@ Medí el color de cada letra (tinta ÷ ancho) en relación con la Bold y lo norm
 
 ---
 
-## 2. La gota: usar la construcción de la Bold
+## 2. La gota: usar la construcción de la Bold (opción A, elegida por Jostin el 17 dic)
 
 Tu gota no es la de la Bold con otro tamaño. La de la Bold tiene **fondo en semicírculo** (diámetro = ancho de la gota), **costados casi rectos** que se estrechan apenas (6 % del ancho hasta la cintura), un **nodo de cintura a media altura sobre guía** (348 en mayúscula, 230,67 en minúscula) y **punta redondeada**. La tuya es una lágrima clásica de 4 nodos: fondo plano y ancho, punta aguda y hombros cargados. Por eso en Regular se ve como cebolla: en Bold la gota es un acento dentro de paredes gruesas (128 de ancho en una O de 598), en Regular es casi toda la contraforma (234 en 514) y su forma manda en toda la letra.
 
