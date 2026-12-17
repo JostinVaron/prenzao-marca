@@ -25,6 +25,12 @@ RD.SYM.update({'Z':'180','s':'180','Y':'X'})
 for g,(ix,iy) in json.load(open('/tmp/r34w/ajuste_peso.json')).items():
     adv=hmB[g][0]-(46 if g.isupper() else 44)
     G[g]={'cs':[[C(s) for s in c] for c in RD.derive(B,g,ix,iy,adv)],'adv':float(adv),'origen':'gris parejado, desde Bold v2.201 (%s, %s)'%(ix,iy)}
+# 2c) panzas de B, P y R más delgadas (decisión de Jostin 17-dic): el hueco es la misma gota pequeña ×1.15
+#     (gota_panza_regular, 156.4 × 216.2), con el mismo giro y la pared izquierda donde termina el asta.
+import panza_gota as PG
+ESC_PANZA=1.15
+for g in 'BPR':
+    G[g]['cs']=PG.panzas(g,G[g]['cs'],ESC_PANZA); G[g]['origen']+=' + panzas con gota_panza_regular (×%.2f)'%ESC_PANZA
 # 3) cifras y signos
 Rs=json.load(open('/tmp/r34w/resto.json'))
 for g,v in Rs.items():

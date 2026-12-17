@@ -25,6 +25,11 @@ Base: la v3.400 de la otra IA (54 letras aprobadas por Jostin en 4 paquetes) y l
 6. **Espaciado** con el ritmo de la Bold: cada blanco visible de la Bold + 21 u (21 u es lo que la H de la v3.400 ya tenía de más frente a la H Bold). Reglas de familia: b=d=p=q en la panza, mismos palos, u = n girada, W = M girada, simétricas iguales a los dos lados. Espacio: 199 u (misma proporción con la n que en la Bold).
 7. **Kerning**: 1.275 pares = el kerning aprobado de la Bold + lo que cambia por el peso (método IBO medido en las dos fuentes). Mayúscula+mayúscula 420, mayúscula+minúscula 463, minúscula+minúscula 318, con punto/coma 74. Tope −150..+50, nunca menos de 30 u de tinta a tinta. Solo 3 pares tocan el tope.
 8. **Nombres**: Prenzao Regular, Version 3.401 propuesta, peso 400.
+9. **Panzas de B, P y R** (decisión de Jostin, 17-dic: adelgazar solo las panzas). En la v3.400 el hueco de las tres es una copia exacta de la gota pequeña (136 × 188): P y R derecha con el origen en la guía 465.33, B dos veces girada 102° y 78°. Para no romper la regla de copias, el hueco sigue siendo una sola gota para las tres, ahora `gota_panza_regular` = la gota pequeña ×1.15 (156.4 × 216.2, misma construcción de 6 nodos), con el mismo giro y la misma altura. La pared izquierda del hueco queda donde termina el asta: P 158 u y R 167 u (su propio asta debajo de la panza; antes la panza les engordaba el asta a 171 y 181) y B igual que antes (138). El contorno de afuera no cambia.
+   - Gris en texto frente a la mediana: B 1.104 → 1.048, P 1.097 → 1.060, R 1.097 → 1.071 (E ya estaba en 1.041). R conserva más porque la pierna no se tocó.
+   - Trazos de la panza (u): B barras 141/152/141 → 130/132/130, curva derecha 131/147 → 104/119; P barras 128/135 → 114/121, curva 121 → 112; R barras 126/139 → 112/125.
+   - Con ×1.20 el gris baja más, pero la cintura de B queda en 94 u, más fina que cualquier curva de la fuente; por eso se dejó ×1.15.
+   - El kerning no cambia (depende del contorno de afuera). Hoja: `panzas_BPR_antes_ahora.png`.
 
 ## 3. Control de calidad
 
@@ -35,7 +40,7 @@ Base: la v3.400 de la otra IA (54 letras aprobadas por Jostin en 4 paquetes) y l
 
 ## 4. Decisiones que quedan para Jostin
 
-1. **B, P, R** salen ~10 % más oscuras en texto que la mediana (la otra IA las engrosó a propósito para igualar sus astas a la H). Opciones: dejarlas, o adelgazar solo las panzas.
+1. ~~**B, P, R** salen ~10 % más oscuras~~ Resuelto el 17-dic: Jostin eligió adelgazar solo las panzas (punto 2.9). Queda por auditar el tamaño de la gota de la panza (×1.15).
 2. **Nodos intermedios**: limpiarlos (dejar solo extremos y guías) cambia la silueta hasta ~1 u y rompe parte de la G2. Opciones: dejarlos, o limpiarlos.
 3. **Tildes**: tamaño (134 u) y separación de la diéresis (132 u entre centros).
 4. **Espaciado de minúsculas**: +21 u como las mayúsculas (propuesto) o +14 u (lo que tenía la n de la v3.400, un poco más apretado).
