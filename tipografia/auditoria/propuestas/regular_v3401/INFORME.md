@@ -38,6 +38,10 @@ Base: la v3.400 de la otra IA (54 letras aprobadas por Jostin en 4 paquetes) y l
 - Nodos: 5.890 en total; 1.908 en extremo o guía y 3.982 intermedios del ajuste B-spline.
 - FontBakery (universal) OTF y TTF: sin fallas; 1 aviso de cantidad de contornos (diseño de gotas) y 1 de anchos de signos matemáticos.
 
+## 3b. Corrección del 17-dic (noche): huecos rellenos
+
+La v3.401 que subí antes tenía un error mío al compilar: en 22 glifos (O, D, Q, 0, 4, %, °, a, b, d, g, o, p, q, @ y sus tildes) el hueco giraba en el mismo sentido que el contorno de afuera. Mis pliegos no lo mostraban, pero en Android, navegadores y apps que pintan con la regla non-zero esos huecos salían negros (lo detectó el informe de la otra IA del 17-dic). Ahora el compilador orienta cada contorno según su anidamiento (exterior antihorario en OTF, horario en TTF; huecos al revés). Verificado: 0 glifos mal en OTF y TTF, y render con FreeType con los huecos abiertos. Formas, márgenes y kerning no cambian.
+
 ## 4. Decisiones que quedan para Jostin
 
 1. ~~**B, P, R** salen ~10 % más oscuras~~ Resuelto el 17-dic: Jostin eligió adelgazar solo las panzas (punto 2.9). Jostin aprobó la gota de la panza ×1.15 el 17-dic.
