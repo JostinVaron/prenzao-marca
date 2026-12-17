@@ -40,10 +40,10 @@ Base: la v3.400 de la otra IA (54 letras aprobadas por Jostin en 4 paquetes) y l
 
 ## 4. Decisiones que quedan para Jostin
 
-1. ~~**B, P, R** salen ~10 % más oscuras~~ Resuelto el 17-dic: Jostin eligió adelgazar solo las panzas (punto 2.9). Queda por auditar el tamaño de la gota de la panza (×1.15).
+1. ~~**B, P, R** salen ~10 % más oscuras~~ Resuelto el 17-dic: Jostin eligió adelgazar solo las panzas (punto 2.9). Jostin aprobó la gota de la panza ×1.15 el 17-dic.
 2. **Nodos intermedios**: limpiarlos (dejar solo extremos y guías) cambia la silueta hasta ~1 u y rompe parte de la G2. Opciones: dejarlos, o limpiarlos.
 3. **Tildes**: tamaño (134 u) y separación de la diéresis (132 u entre centros).
-4. **Espaciado de minúsculas**: +21 u como las mayúsculas (propuesto) o +14 u (lo que tenía la n de la v3.400, un poco más apretado).
+4. **Espaciado de minúsculas**: +21 u como las mayúsculas (propuesto) o +14 u (lo que tenía la n de la v3.400, un poco más apretado). Hoja: `espaciado_minusculas_A_B.png` (A = +21, n con 55 u por lado; B = +14, n con 48/49 u).
 5. Fallas heredadas de la **Bold**: el ¢ tiene restos de una unión (huecos de área cero) y se ve como mancha; el # también es mancha; el guion tiene 130 u de margen por lado. La Regular los hereda.
 
 ## 5. Cómo se reconstruye
