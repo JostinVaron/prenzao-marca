@@ -31,19 +31,19 @@ Criterios que Jostin dio para la letra y la marca:
 | Pieza | Estado |
 |---|---|
 | Logo B (v3) | Elegido por Jostin el 11-dic-2026 como opción final. Ver `logo/` |
-| Paleta | Oficial: 5 colores con Pantone, CMYK y HEX. Ver `color/` |
+| Paleta | Oficial y calibrada por Jostin el 18-dic-2026: 5 colores con Pantone C y U, HEX, RGB y CMYK FOGRA39. Ver `color/` |
 | Tipografía | **Completa y aprobada por Jostin (18-dic-2026):** Prenzao Bold y Regular v3.605, Prenzao Condensed Bold y Regular v3.605 y Prenzao Sans v3.603 en 4 estilos, con kerning completo y Font Bakery 0 FAIL. Ver `tipografia/fuentes/LEEME_Tipografia.md` |
 | Licencia de la fuente | Pendiente |
 | PDF de imprenta | Preflight por código 12/12 OK, sin certificar PDF/X-4 |
 
 ## Paleta (resumen)
-| Color | HEX | Pantone | CMYK | Uso |
+| Color | HEX | Pantone | CMYK (FOGRA39) | Uso |
 |---|---|---|---|---|
-| Naranja Brasa | `#E35205` | 166 C | 0 76 100 0 | marca, rellenos, títulos grandes |
-| Espresso Tostado | `#382F2D` | 412 C | 45 55 55 85 (texto en K100) | letras y texto |
-| Crema Ajo | `#EFDBB2` (pantalla `#F7F0E2`) | 7506 C | 0 7 26 0 | fondo |
-| Dorado Plancha | `#F2A900` | 130 C | 0 32 100 0 | apoyo y precios |
-| Verde Cilantro | `#00843D` | 348 C | 96 0 100 12 | solo acento |
+| Naranja Brasa | `#E65404` | 166 C / 166 U | 0 75 100 5 | marca, rellenos, títulos grandes |
+| Espresso Tostado | `#30261D` | Black 4 C / Black 4 U | 30 60 75 95 (texto pequeño en K100) | letras y texto |
+| Crema Ajo | `#EFDBB4` (pantalla `#F7F0E2`) | 7506 C / 7506 U | 5 13 35 0 | fondo |
+| Dorado Plancha | `#E1A526` | 2007 C / 2007 U | 5 35 95 10 | apoyo y precios |
+| Verde Cilantro | `#006939` | 349 C / 349 U | 90 10 95 45 | solo acento |
 
 Protagonistas: Naranja y Espresso sobre fondo Crema. Dorado y Verde solo de apoyo.
 Combinaciones del logo: 1 crema sobre naranja, 2 crema sobre espresso, 3 espresso sobre dorado, 4 naranja sobre crema.

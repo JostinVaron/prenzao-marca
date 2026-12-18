@@ -1,9 +1,9 @@
-/* Paleta oficial Prenzao. Fuente: color/paleta.json. No agregar colores. */
+/* Paleta oficial Prenzao, calibrada 2026-12-18. Fuente: color/paleta.json. No agregar colores. */
 :root {
-  --prenzao-naranja-brasa: #E35205;    /* Pantone 166 C · marca, rellenos, títulos grandes */
-  --prenzao-espresso-tostado: #382F2D; /* Pantone 412 C · letras y texto */
-  --prenzao-crema-ajo: #EFDBB2;        /* Pantone 7506 C · fondo impreso */
+  --prenzao-naranja-brasa: #E65404;      /* Pantone 166 C · marca, rellenos, títulos grandes */
+  --prenzao-espresso-tostado: #30261D;   /* Pantone Black 4 C · letras y texto */
+  --prenzao-crema-ajo: #EFDBB4;          /* Pantone 7506 C · fondo impreso */
   --prenzao-crema-ajo-pantalla: #F7F0E2; /* fondo en pantalla */
-  --prenzao-dorado-plancha: #F2A900;   /* Pantone 130 C · apoyo y precios */
-  --prenzao-verde-cilantro: #00843D;   /* Pantone 348 C · solo acento */
+  --prenzao-dorado-plancha: #E1A526;     /* Pantone 2007 C · apoyo y precios */
+  --prenzao-verde-cilantro: #006939;     /* Pantone 349 C · solo acento */
 }

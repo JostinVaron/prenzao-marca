@@ -1,15 +1,15 @@
 {
-  "_nota": "Paleta oficial de Prenzao. Valores copiados de imprenta/Imprenta_Prenzao_2026-12-11.md (tabla de color) y del estado de marca del 2026-12-16. No agregar colores: lo decide Jostin.",
+  "_nota": "Paleta oficial de Prenzao, calibrada el 2026-12-18 (ver color/Estudio_color_2026-12-18.md). Pantone C y U de la biblioteca Pantone+ Solid V3 (Lab D50); HEX por conversion sRGB; CMYK para estucado FOGRA39 con su distancia dE2000 al Pantone. No agregar colores: lo decide Jostin.",
   "protagonistas": ["naranja_brasa", "espresso_tostado"],
   "fondo": "crema_ajo",
   "apoyo": ["dorado_plancha"],
   "acento": ["verde_cilantro"],
   "colores": {
-    "naranja_brasa":    {"nombre": "Naranja Brasa",    "hex": "#E35205", "pantone": "166 C",  "cmyk": "C0 M76 Y100 K0", "uso": "marca, rellenos, títulos grandes"},
-    "espresso_tostado": {"nombre": "Espresso Tostado", "hex": "#382F2D", "pantone": "412 C",  "cmyk": "C45 M55 Y55 K85 (masas); texto en K100", "uso": "letras y texto"},
-    "crema_ajo":        {"nombre": "Crema Ajo",        "hex": "#EFDBB2", "hex_pantalla": "#F7F0E2", "pantone": "7506 C", "cmyk": "C0 M7 Y26 K0", "uso": "fondo"},
-    "dorado_plancha":   {"nombre": "Dorado Plancha",   "hex": "#F2A900", "pantone": "130 C",  "cmyk": "C0 M32 Y100 K0", "uso": "apoyo y precios"},
-    "verde_cilantro":   {"nombre": "Verde Cilantro",   "hex": "#00843D", "pantone": "348 C",  "cmyk": "C96 M0 Y100 K12", "uso": "solo acento"}
+    "naranja_brasa":    {"nombre": "Naranja Brasa",    "pantone": "166 C",     "pantone_u": "166 U",     "hex": "#E65404", "rgb": "230 84 4",   "cmyk_fogra39": "C0 M75 Y100 K5",  "dE_cmyk": 2.3, "uso": "marca, rellenos, titulos grandes"},
+    "espresso_tostado": {"nombre": "Espresso Tostado", "pantone": "Black 4 C", "pantone_u": "Black 4 U", "hex": "#30261D", "rgb": "48 38 29",   "cmyk_fogra39": "C30 M60 Y75 K95 (masas); texto pequeno en K100", "dE_cmyk": 1.1, "uso": "letras y texto"},
+    "crema_ajo":        {"nombre": "Crema Ajo",        "pantone": "7506 C",    "pantone_u": "7506 U",    "hex": "#EFDBB4", "rgb": "239 219 180", "hex_pantalla": "#F7F0E2", "cmyk_fogra39": "C5 M13 Y35 K0", "dE_cmyk": 1.4, "uso": "fondo"},
+    "dorado_plancha":   {"nombre": "Dorado Plancha",   "pantone": "2007 C",    "pantone_u": "2007 U",    "hex": "#E1A526", "rgb": "225 165 38", "cmyk_fogra39": "C5 M35 Y95 K10", "dE_cmyk": 0.6, "uso": "apoyo y precios"},
+    "verde_cilantro":   {"nombre": "Verde Cilantro",   "pantone": "349 C",     "pantone_u": "349 U",     "hex": "#006939", "rgb": "0 105 57",   "cmyk_fogra39": "C90 M10 Y95 K45", "dE_cmyk": 0.8, "uso": "solo acento"}
   },
   "combinaciones_logo": [
     {"id": 1, "fondo": "naranja_brasa",    "logo": "crema_ajo"},
