@@ -1,4 +1,4 @@
-# Familia tipográfica Prenzao · Bold y Regular v3.601 · Sans v3.601 en 4 estilos (18-dic-2026)
+# Familia tipográfica Prenzao · Bold y Regular v3.601 · Sans v3.602 en 4 estilos (18-dic-2026)
 
 > **Bold y Regular v3.601 (18-dic-2026), versión oficial.** Base: la v3.600 que Jostin aprobó el 18-dic-2026 («aprobé Bold y Regular v3.600 como la base oficial»), tomada tal cual: siluetas, grosores, gotas y nodos sin tocar (las siluetas de Bold son idénticas a la v3.600; en Regular solo se movieron 11 glifos de lado, sin cambiar su forma). Pase final hecho sobre esa base:
 > - **Kerning GPOS rehecho con el método IBO** sobre los glifos armonizados, los 34 acentuados nuevos y los signos nuevos: Bold 14 427 pares, Regular 15 854 (antes 6189 y 1278). Los pares entre letras que no cambiaron conservan el valor aprobado; ningún par deja la tinta a menos de 30 u (o de lo que ya tenía el par aprobado).
@@ -10,15 +10,26 @@
 > - Herramientas en `tipografia/herramienta/v3601/`. La versión anterior (Bold v2.201 y Regular v2.100) está en `tipografia/historico/fuentes_v2.201/`. Lo que sigue abajo es historia de versiones anteriores.
 
 
-> **Prenzao Sans v3.601 en 4 estilos (18-dic-2026), versión oficial.** Jostin pidió el 18-dic-2026 «Sans ya, Condensed espera»: pulir y publicar las 4 Sans del paquete de familia v3.600; la Condensed no se publica hasta que él la revise.
+> **Prenzao Sans v3.602 en 4 estilos (18-dic-2026), versión oficial.** Jostin eligió el 18-dic-2026 «Mantener 95 y corregir»: se conserva el trazo de 95 u del estudio de peso de la otra IA y se corrigen los defectos que ese estudio dejó en puntos y guiones (ver el informe técnico ampliado de la Sans v3.600).
+> - **Puntos redondos:** el ensanche +5,5 u (Regular) y +25 u (Bold) seguido de un reescalado vertical había dejado los puntos aplastados (Bold: punto 150 × 100, puntos de : ; i j ¨ 150 × 137; Regular 111 × 100). Ahora son círculos del ancho que tenían: Regular 111 × 111, Bold 150 × 150, apoyados en la línea base o con el tope donde estaba. Glifos: . : ; ! ¡ ? ¿ … · • ÷ ¨, i, j y las letras con diéresis (en Regular solo hacía falta en . … · • ¨).
+> - **Guiones al grosor de las letras:** - – — pasan de 75 u a 85 u (Regular) y 117 u (Bold), el grosor de los brazos de la E; − queda en 84 / 113, igual que la barra del +; _ también en 85 / 117. Puntas redondas, mismo largo.
+> - **Raya y guion bajo sin margen:** — y _ vuelven a tocar los bordes de su ancho (como en la v2.100), sin los 14 u que les había puesto el piso de márgenes. Ancho de —: 971 (Regular) y 1010 (Bold); de _: 551 y 590.
+> - **Cursivas:** las mismas formas nuevas inclinadas 10°, con los mismos anchos.
+> - **Kerning:** se mantienen los valores de la v3.601 (Regular 11 103 pares, Bold 11 300). Al rehacer el IBO con los guiones más gruesos, todos los pares letra–guion subían +10 / +25 por el cambio de área de la banda y no por espaciado real; por eso no se tomó. Se reabrieron 9 pares en Regular y 11 en Bold (sobre todo C, F y Ç con guiones y ·, guiones con J, Ï) hasta dejar al menos 12 u de tinta.
+> - **Choques:** 0 pares se tocan y ninguno queda a menos de 12 u en los 4 estilos (forma completa, acentos incluidos).
+> - **Control de calidad:** Font Bakery universal 0 FAIL en OTF y TTF (mismos ERROR de consulta en línea y los mismos 3 WARN de la v3.601 en TTF). OTS: OK en los 12 archivos. Contornos con sentido correcto en los 8. Antes y ahora: `Control_de_calidad/Antes_y_ahora_puntos_guiones.png`; espécimen: `Control_de_calidad/Especimen_Sans_v3602.png`.
+> - Pendiente fuera de este pase: el estudio convirtió los bordes rectos en muchos nodos curvos (la H pasó de 40 a 144 nodos); las astas siguen rectas y no se ve en pantalla ni impreso, así que no se tocó.
+> - Para web: `web/PrenzaoSans-Regular.woff2`, `-Italic`, `-Bold` y `-BoldItalic`.
+> - La Sans v3.601 está en `tipografia/historico/fuentes_v3.601_sans/`. Herramientas en `tipografia/herramienta/v3602/sans/`.
+
+> **Prenzao Sans v3.601 en 4 estilos (18-dic-2026), reemplazada por la v3.602 el mismo día.** Jostin pidió el 18-dic-2026 «Sans ya, Condensed espera»: pulir y publicar las 4 Sans del paquete de familia v3.600; la Condensed no se publica hasta que él la revise.
 > - **Estilos:** Regular, Italic, Bold y Bold Italic (familia «Prenzao Sans» con los 4 estilos enlazados). Las cursivas son la versión recta inclinada 10° (no son cursivas dibujadas aparte), con los mismos anchos.
-> - **Formas sin tocar:** siluetas, anchos y métricas son los del paquete v3.600. 193 glifos y 194 caracteres por estilo. Las cifras son de ancho fijo (594) para alinear precios.
+> - **Formas:** siluetas, anchos y métricas son los del paquete v3.600. 193 glifos y 194 caracteres por estilo. Las cifras son de ancho fijo (594) para alinear precios.
 > - **Kerning rehecho por estilo** con el método IBO, tomando como referencia el kerning aprobado de la Sans v2.100: Regular 11 103 pares, Bold 11 300 (antes los 4 estilos llevaban los mismos 8553 pares de la Sans v2.100, y en Bold y Bold Italic 23 y 24 pares chocaban). Las cursivas usan el kerning de su recto, porque al inclinar las dos letras por igual el blanco entre ellas no cambia. El kerning cubre letras y puntuación; cifras, operadores y símbolos van sin kerning, con su espaciado propio.
 > - **Choques:** 0 pares se tocan en los 4 estilos y ningún par deja la tinta a menos de 12 u (medido con la forma completa, acentos incluidos).
 > - **Datos de estilo (STAT)** añadidos: ejes de peso (Regular 400, Bold 700) e inclinación (recta o Italic), para que los programas agrupen bien la familia.
 > - Versión 3.601 en nombres, head y CFF; rangos Unicode de OS/2 recalculados.
-> - **Control de calidad:** Font Bakery universal 0 FAIL en OTF y TTF (`Control_de_calidad/FontBakery_Sans_OTF.html` y `_TTF.html`). Los ERROR son la consulta en línea de nombres, que la red de trabajo no deja abrir. En TTF quedan 3 WARN: conteo de contornos de la @ en Bold y Bold Italic (por su diseño) y el ángulo de Bold Italic, que Font Bakery estima mal desde los contornos (las astas miden 10° a la derecha, como dice la fuente). OTS: OK en los 12 archivos (OTF, TTF y WOFF2). Contornos con sentido correcto en los 8 archivos. Espécimen: `Control_de_calidad/Especimen_Sans_v3601.png`.
-> - Para web: `web/PrenzaoSans-Regular.woff2`, `-Italic`, `-Bold` y `-BoldItalic`.
+> - **Control de calidad:** Font Bakery universal 0 FAIL en OTF y TTF (`Control_de_calidad/FontBakery_Sans_OTF.html` y `_TTF.html`). Los ERROR son la consulta en línea de nombres, que la red de trabajo no deja abrir. En TTF quedan 3 WARN: conteo de contornos de la @ en Bold y Bold Italic (por su diseño) y el ángulo de Bold Italic, que Font Bakery estima mal desde los contornos (las astas miden 10° a la derecha, como dice la fuente). OTS: OK en los 12 archivos (OTF, TTF y WOFF2). Contornos con sentido correcto en los 8 archivos. Espécimen: `tipografia/historico/fuentes_v3.601_sans/Especimen_Sans_v3601.png`.
 > - La Sans v2.100 (solo Regular) está en `tipografia/historico/fuentes_v2.201/`. Herramientas en `tipografia/herramienta/v3601/sans/`.
 > - **Pendiente de Jostin:** Prenzao Condensed (Regular y Bold) del paquete v3.600 queda sin publicar hasta su revisión: es la Display comprimida al 80 % con las astas vueltas a engrosar, y su kerning es el de la Display ×0,8.
 

@@ -17,7 +17,7 @@ def chequeo(M,A,B,k,minimo):
     nota=''
     while M.blanco(A,B,k)[1]<minimo-0.5: k+=5; nota='abierto por choque'
     return k,nota
-OLD=MotorSans('/home/claude/prenzao-marca/tipografia/fuentes/PrenzaoSans-Regular.otf'); NEW=MotorSans(sys.argv[1])
+OLD=MotorSans('/home/claude/prenzao-marca/tipografia/historico/fuentes_v2.201/PrenzaoSans-Regular.otf'); NEW=MotorSans(sys.argv[1])
 K0=kerns(OLD.F.f); og=set(OLD.F.f.getGlyphOrder())
 DIG={'zero','one','two','three','four','five','six','seven','eight','nine'}
 import unicodedata
