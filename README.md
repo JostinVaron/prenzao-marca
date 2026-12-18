@@ -27,15 +27,12 @@ Criterios que Jostin dio para la letra y la marca:
 - Colores fuera de la paleta (ni rojo).
 - Detalle en `referencias/DIRECCIONES_RECHAZADAS.md`.
 
-## Estado al 16-dic-2026
+## Estado al 18-dic-2026
 | Pieza | Estado |
 |---|---|
 | Logo B (v3) | Elegido por Jostin el 11-dic-2026 como opción final. Ver `logo/` |
 | Paleta | Oficial: 5 colores con Pantone, CMYK y HEX. Ver `color/` |
-| Prenzao Bold, mayúsculas | Aprobada |
-| Prenzao Bold, minúsculas | Las 27 (a–z y ñ) aprobadas por Jostin en 6 rondas y metidas en la v2.200 el 16-dic. Acentos á é í ó ú ü aprobados el 16-dic: tilde y diéresis copiadas de Á y Ü |
-| Prenzao Regular y Sans | **Sin aprobar** |
-| Kerning | Bold: solo entre mayúsculas, cifras y signos; los pares con minúsculas se quitaron en la v2.200 porque eran de las formas viejas. Regular y Sans: automático, sin revisión |
+| Tipografía | **Completa y aprobada por Jostin (18-dic-2026):** Prenzao Bold y Regular v3.605, Prenzao Condensed Bold y Regular v3.605 y Prenzao Sans v3.603 en 4 estilos, con kerning completo y Font Bakery 0 FAIL. Ver `tipografia/fuentes/LEEME_Tipografia.md` |
 | Licencia de la fuente | Pendiente |
 | PDF de imprenta | Preflight por código 12/12 OK, sin certificar PDF/X-4 |
 
@@ -64,21 +61,20 @@ Tokens listos para usar: `color/paleta.json` y `color/paleta.css`.
 |---|---|
 | `logo/` | Logo B en SVG: las 4 combinaciones y la forma sola a una tinta; documento del logo v3; `maestros/` (SVG maestros naranja y espresso, PNG, láminas) y `fabricacion/` (DXF y STL) |
 | `color/` | Paleta oficial en JSON y CSS |
-| `tipografia/` | Familia Prenzao v2.100: `fuentes/` (Bold, Regular y Sans en OTF y TTF), `especimenes/`, normas de construcción v0.13 vigentes y `historico/` con la v0.12. Para cerrar la tipografía: `BRIEF_TIPOGRAFIA.md`, `AUDITORIA_PLANTILLA.md`, `auditoria/` (medidas y rondas) y `especimenes/auditoria/` |
+| `tipografia/` | Solo la familia final: `fuentes/` con las 16 fuentes (OTF y TTF), `web/` con los 8 WOFF2, `LEEME_Tipografia.md` y `Control_de_calidad/` (muestra de la familia e informes de Font Bakery). Versiones viejas, herramientas y rondas de auditoría están en el historial de git, no en las carpetas |
 | `normas/` | Guía de diseño para auditar piezas (16-dic-2026) |
 | `imprenta/` | Especificaciones de imprenta; `pdf/` con los 11 PDF del logo y la carta de verificación de color A4 |
 | `referencias/` | Investigación de marca con fuentes y direcciones rechazadas |
 | `FALTANTES.md` | Lo que todavía no está aquí y dónde está |
 
 ## Notas sobre los documentos
-- Los documentos de `normas/`, `logo/`, `tipografia/` e `imprenta/` se copiaron tal cual del proyecto de trabajo. Las rutas que mencionan (`~/Prenzao_Bold_Kit/...`) son del PC de Jostin, no de este repo.
-- `tipografia/Familia_Prenzao_v1.300_2026-12-11.md` conserva su nombre original, pero su contenido es la **v2.100** vigente.
+- Los documentos de `normas/`, `logo/` e `imprenta/` se copiaron tal cual del proyecto de trabajo. Las rutas que mencionan (`~/Prenzao_Bold_Kit/...`) son del PC de Jostin, no de este repo.
 - Los SVG del logo se generaron a partir del trazado exacto de los SVG oficiales de combinación 1, 2 y 4; la combinación 3 usa el mismo trazado con los colores de la tabla de imprenta (mismo `viewBox` 2993,03 × 2760,42 y la misma ruta); solo se quitaron los metadatos. La forma sola sin fondo es ese mismo trazado, sin la zona de respeto.
-- Lo poco que falta (informes de Font Bakery y código de la familia v2.1) está en `FALTANTES.md`.
+- Lo que falta está en `FALTANTES.md`.
 
 ## Cómo usar este repo si eres una IA
 1. Lee este README, luego `normas/Guia_Diseno_Prenzao_2026-12-16.md` como lista de chequeo.
 2. Usa solo la paleta de `color/` y el logo de `logo/`.
-3. Para texto, usa la familia Prenzao de `tipografia/fuentes/`. Recuerda que en Bold solo las mayúsculas y las 27 minúsculas sin acento están aprobadas; nunca la reemplaces con otra fuente.
+3. Para texto, usa la familia Prenzao de `tipografia/fuentes/` (Bold, Regular, Condensed y Sans, todas aprobadas). Nunca la reemplaces con otra fuente.
 4. Marca cada cifra como medida, estimada o supuesta. No digas "cumple" sin haberlo medido.
 5. Entrega borradores con lo que decidiste y por qué, para que Jostin los audite.

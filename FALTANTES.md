@@ -1,10 +1,9 @@
 # Lo que falta
 
-Todo el material existente ya está en el repo (subido el 2026-12-16 desde el celular y desde el Ubuntu de Termux).
+La tipografía está completa desde el 18-dic-2026 (ver `tipografia/fuentes/LEEME_Tipografia.md`).
 
 ## Lo que todavía no existe
-- Kerning de Bold con minúsculas, y Bold final con revisión de calidad (Font Bakery) y WOFF2.
-- Regular y Sans aprobadas, kerning revisado a ojo.
+- Licencia de la fuente.
+- Decisión de Jostin sobre las cifras de Prenzao Regular: hoy son proporcionales; las de Sans son de ancho fijo.
 - Plantillas de uso (carta, aviso, redes, empaque) aprobadas.
 - Manual de marca con valores y 3 o 4 atributos escritos por Jostin.
-- Licencia de la fuente.
