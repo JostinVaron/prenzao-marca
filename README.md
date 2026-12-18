@@ -30,7 +30,8 @@ Criterios que Jostin dio para la letra y la marca:
 ## Estado al 18-dic-2026
 | Pieza | Estado |
 |---|---|
-| Logo B (v3) | Elegido por Jostin el 11-dic-2026 como opción final. Ver `logo/` |
+| Logo P1 (pan espejo) | Aprobado por Jostin el 16-dic-2026, reemplaza al v3. SVG, PNG, DXF y PDF en el repo desde el 18-dic-2026 con la paleta calibrada. Ver `logo/Logo_Prenzao_P1_2026-12-16.md` |
+| Plantillas visuales | En borrador, sin aprobar. Para retomarlas: `plantillas/CONTINUAR.md` |
 | Paleta | Oficial y calibrada por Jostin el 18-dic-2026: 5 colores con Pantone C y U, HEX, RGB y CMYK FOGRA39. Ver `color/` |
 | Tipografía | **Completa y aprobada por Jostin (18-dic-2026):** Prenzao Bold y Regular v3.605, Prenzao Condensed Bold y Regular v3.605 y Prenzao Sans v3.603 en 4 estilos, con kerning completo y Font Bakery 0 FAIL. Ver `tipografia/fuentes/LEEME_Tipografia.md` |
 | Licencia de la fuente | Pendiente |
@@ -50,26 +51,27 @@ Combinaciones del logo: 1 crema sobre naranja, 2 crema sobre espresso, 3 espress
 Tokens listos para usar: `color/paleta.json` y `color/paleta.css`.
 
 ## Logo (resumen)
-- Bloque de 2523,69 × 2291,09 u (unidades de la fuente, 1000 u por em). Dos filas, PREN y ZAO, entre un "pan" arriba y uno abajo.
+- Logo P1 (pan espejo). Bloque de 2523,69 × 2408,42 u (unidades de la fuente, 1000 u por em). Dos filas, PREN y ZAO, entre un "pan" arriba y uno abajo.
 - Zona de respeto: 234,67 u alrededor (9,3 % del ancho del logo).
 - Tamaño mínimo recomendado: 13,9 mm de ancho en offset y digital; 22,2 mm en serigrafía, vinilo y bordado.
 - No se redibuja, no se deforma, no se recolorea fuera de las combinaciones. Siempre desde los SVG de `logo/`.
-- Reglas completas: `logo/Logo_Prenzao_v3_2026-12-11.md`.
+- Reglas completas: `logo/Logo_Prenzao_P1_2026-12-16.md` (cambios de P1) y `logo/Logo_Prenzao_v3_2026-12-11.md` (construcción).
 
 ## Mapa del repositorio
 | Carpeta | Contenido |
 |---|---|
-| `logo/` | Logo B en SVG: las 4 combinaciones y la forma sola a una tinta; documento del logo v3; `maestros/` (SVG maestros naranja y espresso, PNG, láminas) y `fabricacion/` (DXF y STL) |
+| `logo/` | Logo P1 en SVG: las 4 combinaciones y la forma sola a una tinta; documentos del logo P1 y v3; `maestros/` (SVG maestros naranja y espresso, PNG, láminas) y `fabricacion/` (DXF y STL) |
 | `color/` | Paleta oficial en JSON y CSS |
 | `tipografia/` | Solo la familia final: `fuentes/` con las 16 fuentes (OTF y TTF), `web/` con los 8 WOFF2, `LEEME_Tipografia.md` y `Control_de_calidad/` (muestra de la familia e informes de Font Bakery). Versiones viejas, herramientas y rondas de auditoría están en el historial de git, no en las carpetas |
 | `normas/` | Guía de diseño para auditar piezas (16-dic-2026) |
 | `imprenta/` | Especificaciones de imprenta; `pdf/` con los 11 PDF del logo y la carta de verificación de color A4 |
+| `plantillas/` | `CONTINUAR.md` para retomar las plantillas visuales y `borrador_2026-12-18/` con el borrador, scripts e imágenes |
 | `referencias/` | Investigación de marca con fuentes y direcciones rechazadas |
 | `FALTANTES.md` | Lo que todavía no está aquí y dónde está |
 
 ## Notas sobre los documentos
 - Los documentos de `normas/`, `logo/` e `imprenta/` se copiaron tal cual del proyecto de trabajo. Las rutas que mencionan (`~/Prenzao_Bold_Kit/...`) son del PC de Jostin, no de este repo.
-- Los SVG del logo se generaron a partir del trazado exacto de los SVG oficiales de combinación 1, 2 y 4; la combinación 3 usa el mismo trazado con los colores de la tabla de imprenta (mismo `viewBox` 2993,03 × 2760,42 y la misma ruta); solo se quitaron los metadatos. La forma sola sin fondo es ese mismo trazado, sin la zona de respeto.
+- Los SVG del logo usan el trazado exacto de P1 (`viewBox` 2993,03 × 2877,75 con zona de respeto). La forma sola sin fondo es ese mismo trazado, sin la zona de respeto.
 - Lo que falta está en `FALTANTES.md`.
 
 ## Cómo usar este repo si eres una IA
