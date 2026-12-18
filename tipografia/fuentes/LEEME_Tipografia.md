@@ -1,6 +1,12 @@
-# Familia tipográfica Prenzao · Bold y Regular v3.604 · Sans v3.603 en 4 estilos (18-dic-2026)
+# Familia tipográfica Prenzao · Bold y Regular v3.605 · Sans v3.603 en 4 estilos (18-dic-2026)
 
-> **Mayúsculas Regular sin huecos (18-dic-2026): Bold y Regular v3.604.** Jostin vio que las mayúsculas de Regular se veían «llenas de huecos»: sus astas son la mitad de gruesas que en Bold, pero las muescas eran casi el doble de anchas. Eligió «la mejor opción para no afectar las demás letras y que se vea profesional» (muescas a mitad de camino entre Regular y Bold), pidió engrosar el palo del medio de M y W y redondear la punta de la M, y aprobó publicar. Cambios, solo en Regular:
+> **V y G redondeadas (18-dic-2026): Bold y Regular v3.605.** Jostin pidió darle a otras letras el mismo trato que al pie de la M. Se midió el ancho a 20 u de cada punta en Regular contra Bold: solo la G y la V quedaban en pico donde Bold es redondo. Jostin aprobó publicar. Cambios, solo en Regular:
+> - G: el pie de la gota (una espina de 52 u) se rehízo con la construcción del pie de Bold (muesca vertical y esquina redonda): 73 u.
+> - V: la punta de abajo se redondeó con los lados continuos: 72 → 85 u.
+> - Se revisaron y quedan igual: W (cabeza del medio igual a la de Bold, escalada), Q, C, S, v, w, y, k (misma proporción frente a Bold que el resto de la Regular). Sans es de trazo parejo con remates redondos y no tiene este problema.
+> - Mismos anchos y kerning, sin choques. Bold solo cambia el número de versión. OTS OK, contornos bien, Font Bakery OTF 0 FAIL / 0 WARN, TTF 0 FAIL / 2 WARN (los conocidos). Herramientas en `tipografia/herramienta/v3605/`; antes y ahora en `Control_de_calidad/Antes_y_ahora_V_G.png`. La v3.604 está en `tipografia/historico/fuentes_v3.604/`.
+
+> **Mayúsculas Regular sin huecos (18-dic-2026): Bold y Regular v3.604, reemplazada por la v3.605 (solo cambiaron V y G).** Jostin vio que las mayúsculas de Regular se veían «llenas de huecos»: sus astas son la mitad de gruesas que en Bold, pero las muescas eran casi el doble de anchas. Eligió «la mejor opción para no afectar las demás letras y que se vea profesional» (muescas a mitad de camino entre Regular y Bold), pidió engrosar el palo del medio de M y W y redondear la punta de la M, y aprobó publicar. Cambios, solo en Regular:
 > - H M N U K X Y W y Ñ Ù Ú Û Ü: muescas a mitad de camino (por ejemplo, H 225 → 170 u, M 150 → 92, N 237 → 186, U 174 → 135). Astas con el mismo grosor; acentos centrados; mismos márgenes, así que la letra se angosta (H 592 → 537, M y W 749 → ~655). La Z no cambia: no tiene muescas.
 > - M y W: palo del medio de 75 a 100 u, tomado de las ranuras; mismo ancho de letra.
 > - M: la punta del medio pasa a ser un pie redondo como el de Bold, sobre la línea base.
