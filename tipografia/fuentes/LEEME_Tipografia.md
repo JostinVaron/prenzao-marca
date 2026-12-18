@@ -1,6 +1,13 @@
-# Familia tipográfica Prenzao · Bold y Regular v3.603 · Sans v3.603 en 4 estilos (18-dic-2026)
+# Familia tipográfica Prenzao · Bold y Regular v3.604 · Sans v3.603 en 4 estilos (18-dic-2026)
 
-> **W nueva (18-dic-2026): Bold y Regular v3.603.** Jostin eligió la opción A: el pico central de la W baja a 600 u (antes llegaba a 700 como las astas), para que no se lea como H. Solo cambia la W; su ancho, sus lados y el kerning quedan iguales. La W ya no es la M girada 180°; la M no cambia. Borradores en `tipografia/auditoria/propuestas/w_v3602/`. OTS OK, contornos bien, Font Bakery sin FAIL. La v3.602 está en `tipografia/historico/fuentes_v3.602/`.
+> **Mayúsculas Regular sin huecos (18-dic-2026): Bold y Regular v3.604.** Jostin vio que las mayúsculas de Regular se veían «llenas de huecos»: sus astas son la mitad de gruesas que en Bold, pero las muescas eran casi el doble de anchas. Eligió «la mejor opción para no afectar las demás letras y que se vea profesional» (muescas a mitad de camino entre Regular y Bold), pidió engrosar el palo del medio de M y W y redondear la punta de la M, y aprobó publicar. Cambios, solo en Regular:
+> - H M N U K X Y W y Ñ Ù Ú Û Ü: muescas a mitad de camino (por ejemplo, H 225 → 170 u, M 150 → 92, N 237 → 186, U 174 → 135). Astas con el mismo grosor; acentos centrados; mismos márgenes, así que la letra se angosta (H 592 → 537, M y W 749 → ~655). La Z no cambia: no tiene muescas.
+> - M y W: palo del medio de 75 a 100 u, tomado de las ranuras; mismo ancho de letra.
+> - M: la punta del medio pasa a ser un pie redondo como el de Bold, sobre la línea base.
+> - Kerning sin cambios y sin choques; solo la Y queda unas 16 u más cerca de signos bajos (sigue a 68 u o más).
+> - Bold solo cambia el número de versión. OTS OK, contornos bien, Font Bakery OTF 0 FAIL / 0 WARN, TTF 0 FAIL / 2 WARN (los mismos avisos conocidos). Herramientas en `tipografia/herramienta/v3604/`; comparaciones en `fuentes/Control_de_calidad/`. La v3.603 está en `tipografia/historico/fuentes_v3.603/`.
+
+> **W nueva (18-dic-2026): Bold y Regular v3.603, reemplazada por la v3.604.** Jostin eligió la opción A: el pico central de la W baja a 600 u (antes llegaba a 700 como las astas), para que no se lea como H. Solo cambia la W; su ancho, sus lados y el kerning quedan iguales. La W ya no es la M girada 180°; la M no cambia. Borradores en `tipografia/auditoria/propuestas/w_v3602/`. OTS OK, contornos bien, Font Bakery sin FAIL. La v3.602 está en `tipografia/historico/fuentes_v3.602/`.
 
 > **Espacio de la j (18-dic-2026): Bold y Regular v3.602, Sans v3.603.** Al ver la familia completa, Jostin notó un hueco entre la i y la j y pidió «solucionalo de forma profesional».
 > - **Causa:** en Regular y Sans la j llevaba su margen izquierdo medido desde la punta de la cola, así que el asta quedaba 108 u (Regular), 97 u (Sans) y 102 u (Sans Bold) más lejos de la letra anterior que el asta de la i. En Bold la j ya estaba bien (su cola entra bajo la letra anterior).
