@@ -1,4 +1,14 @@
-# Familia tipográfica Prenzao v2.100 (11-dic-2026) · Bold v2.201 (17-dic-2026)
+# Familia tipográfica Prenzao · Bold y Regular v3.601 (18-dic-2026) · Sans v2.100
+
+> **Bold y Regular v3.601 (18-dic-2026), versión oficial.** Base: la v3.600 que Jostin aprobó el 18-dic-2026 («aprobé Bold y Regular v3.600 como la base oficial»), tomada tal cual: siluetas, grosores, gotas y nodos sin tocar (las siluetas de Bold son idénticas a la v3.600; en Regular solo se movieron 11 glifos de lado, sin cambiar su forma). Pase final hecho sobre esa base:
+> - **Kerning GPOS rehecho con el método IBO** sobre los glifos armonizados, los 34 acentuados nuevos y los signos nuevos: Bold 14 427 pares, Regular 15 854 (antes 6189 y 1278). Los pares entre letras que no cambiaron conservan el valor aprobado; ningún par deja la tinta a menos de 30 u (o de lo que ya tenía el par aprobado).
+> - **Márgenes finos en Regular:** superíndices ¹ ² ³, fracciones ¼ ½ ¾ y ⁄, ¶ y • con la ley de espaciado; < y > al mismo ancho (573) que los demás operadores.
+> - Versión 3.601 en nombres, head y CFF; rangos Unicode de OS/2 recalculados.
+> - **Control de calidad:** Font Bakery universal 0 FAIL en OTF y TTF. Los 2 ERROR son la consulta en línea de nombres (namecheck.fontdata.com), que la red de trabajo no deja abrir. En TTF quedan 2 WARN de conteo de contornos en la @ (4 contornos por su diseño de anillo más a; se ve bien, comprobado al render). OTS (Chrome y Firefox): OK en OTF, TTF y WOFF2 de los dos pesos. Contornos con sentido correcto en los 6 archivos (huecos abiertos en O D Q a b d g o p q, ver `Control_de_calidad/Contraformas_v3601.png`).
+> - 193 glifos y 194 caracteres por peso. Para web: `web/Prenzao-Bold.woff2` y `web/Prenzao-Regular.woff2`.
+> - **Pendiente de decisión de Jostin:** las cifras de Regular son proporcionales (lo de «cifras de ancho fijo» de abajo ya no aplica a Regular); Prenzao Sans sigue en v2.100.
+> - Herramientas en `tipografia/herramienta/v3601/`. La versión anterior (Bold v2.201 y Regular v2.100) está en `tipografia/historico/fuentes_v2.201/`. Lo que sigue abajo es historia de versiones anteriores.
+
 
 > **Bold v2.201 (17-dic-2026):** pulido de las 27 minúsculas aprobado por Jostin el 17-dic-2026 (detalle en `tipografia/auditoria/propuestas/pulido_bold.md`). Cambios frente a la v2.200: peso igualado en v, x, z y e; nodos llevados a las guías y simetrías exactas (c, s, w, n, u); espaciado de las minúsculas con la ley medida en las mayúsculas; 803 pares nuevos de kerning con minúsculas, medidos con el método IBO (`tipografia/herramienta/pulido_bold/`). Kerning total: 6189 pares. Las mayúsculas, cifras, signos y sus 5386 pares son idénticos a la v2.200 (comprobado glifo por glifo en OTF y TTF). Font Bakery universal: 0 FAIL en OTF y TTF; el único aviso nuevo es que la versión de Bold (2.201) ya no coincide con Regular y Sans (2.100), y se resuelve cuando ellas reciban sus minúsculas. OTS: OK en OTF, TTF y WOFF2. Para web: `web/Prenzao-Bold.woff2`. La v2.200 está en `tipografia/historico/fuentes_v2.200/`.
 

@@ -271,22 +271,22 @@ you're checking.</p>
         <th>✅ PASS</th>
     </tr>
     <tr>
+        <td>2</td>
         <td>0</td>
         <td>0</td>
-        <td>0</td>
+        <td>2</td>
+        <td>84</td>
         <td>6</td>
-        <td>126</td>
-        <td>9</td>
-        <td>213</td>
+        <td>148</td>
     </tr>
     <tr>
+        <td>1%</td>
         <td>0%</td>
         <td>0%</td>
-        <td>0%</td>
+        <td>1%</td>
+        <td>35%</td>
         <td>2%</td>
-        <td>36%</td>
-        <td>3%</td>
-        <td>60%</td>
+        <td>61%</td>
     </tr>
 </table>
         
@@ -314,188 +314,13 @@ immediately.
 <p>FontBakery version: 1.1.0</p>
         
             
-                <h2>OpenType Specification Checks</h2>
-<span class='section__emoji'>
-    ⚠️⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩
-</span>
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-    <h3>
-    
-    Make sure all font files have the same version value.
-</h3>
-<div class='check__idlabel'>Check ID: &lt;FontBakeryCheck:opentype/family/equal_font_versions&gt;</div>
-
-
-    <p>Within a family released at the same time, all members of the family should have the same version number in the head table.</p>
-
-
-
-    <ul>
-    
-        
-            <li>Original proposal: <a href="https://github.com/fonttools/fontbakery/issues/4829">https://github.com/fonttools/fontbakery/issues/4829</a></li>
-        
-    
-    </ul>
-
-<div style="background-color:#ee8">
-
-    
-
-</div>
-
-
-    
-        <details>
-            <summary>
-                ⚠️
-                
-                Family Check
-                
-            </summary>
-            <div>
-                <ul>
-                
-                        <li class='details_item'>
-                            <span class='details_indicator'>
-                            ⚠️ WARN
-                            </span>
-
-                            <span class='details_text'>
-                            <p>Version info differs among font files of the same font project.
-These were the version values found:</p>
-<ul>
-<li>Prenzao-Bold.ttf: 2.2010040283203125</li>
-<li>Prenzao-Regular.ttf: 2.100006103515625</li>
-<li>PrenzaoSans-Regular.ttf: 2.100006103515625</li>
-</ul>
-
-                            
-                             [code: mismatch]
-                            
-                            </span>
-                        </li>
-                
-                </ul>
-            </div>
-        </details>
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-            
         
             
         
             
                 <h2>Universal Profile Checks</h2>
 <span class='section__emoji'>
-    ⚠️⚠️⚠️⚠️⚠️⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩ℹ️ℹ️ℹ️ℹ️ℹ️ℹ️
+    💥💥⚠️⚠️⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩ℹ️ℹ️ℹ️ℹ️
 </span>
 
     
@@ -546,8 +371,6 @@ These were the version values found:</p>
 
     
 
-    
-
 </div>
 
 
@@ -569,15 +392,19 @@ These were the version values found:</p>
                             <span class='details_text'>
                             <p>This check inspects the glyph outlines and detects the total number of contours in each of them. The expected values are infered from the typical ammounts of contours observed in a large collection of reference font families. The divergences listed below may simply indicate a significantly different design on some of your glyphs. On the other hand, some of these may flag actual bugs in the font such as glyphs mapped to an incorrect codepoint. Please consider reviewing the design and codepoint assignment of these to make sure they are correct.</p>
 <p>The following glyphs do not have the recommended number of contours:</p>
-<pre><code>- Glyph name: numbersign	Contours detected: 1	Expected: 2
+<pre><code>- Glyph name: at	Contours detected: 4	Expected: 2
+
+- Glyph name: threesuperior	Contours detected: 3	Expected: 1
+
+- Glyph name: lessequal	Contours detected: 1	Expected: 2
+
+- Glyph name: greaterequal	Contours detected: 1	Expected: 2
 
 - Glyph name: at	Contours detected: 4	Expected: 2
 
-- Glyph name: bar	Contours detected: 1	Expected: 2
+- Glyph name: greaterequal	Contours detected: 1	Expected: 2
 
-- Glyph name: at	Contours detected: 4	Expected: 2
-
-- Glyph name: numbersign	Contours detected: 1	Expected: 2
+- Glyph name: lessequal	Contours detected: 1	Expected: 2
 </code></pre>
 
                             
@@ -609,19 +436,9 @@ These were the version values found:</p>
                             <span class='details_text'>
                             <p>This check inspects the glyph outlines and detects the total number of contours in each of them. The expected values are infered from the typical ammounts of contours observed in a large collection of reference font families. The divergences listed below may simply indicate a significantly different design on some of your glyphs. On the other hand, some of these may flag actual bugs in the font such as glyphs mapped to an incorrect codepoint. Please consider reviewing the design and codepoint assignment of these to make sure they are correct.</p>
 <p>The following glyphs do not have the recommended number of contours:</p>
-<pre><code>- Glyph name: percent	Contours detected: 11	Expected: 4 or 5
+<pre><code>- Glyph name: at	Contours detected: 4	Expected: 2
 
-- Glyph name: at	Contours detected: 3	Expected: 2
-
-- Glyph name: G	Contours detected: 2	Expected: 1
-
-- Glyph name: bar	Contours detected: 1	Expected: 2
-
-- Glyph name: G	Contours detected: 2	Expected: 1
-
-- Glyph name: at	Contours detected: 3	Expected: 2
-
-- Glyph name: percent	Contours detected: 11	Expected: 4 or 5
+- Glyph name: at	Contours detected: 4	Expected: 2
 </code></pre>
 
                             
@@ -633,84 +450,6 @@ These were the version values found:</p>
                 </ul>
             </div>
         </details>
-    
-
-    
-        <details>
-            <summary>
-                ⚠️
-                PrenzaoSans-Regular.ttf
-                
-            </summary>
-            <div>
-                <ul>
-                
-                        <li class='details_item'>
-                            <span class='details_indicator'>
-                            ⚠️ WARN
-                            </span>
-
-                            <span class='details_text'>
-                            <p>This check inspects the glyph outlines and detects the total number of contours in each of them. The expected values are infered from the typical ammounts of contours observed in a large collection of reference font families. The divergences listed below may simply indicate a significantly different design on some of your glyphs. On the other hand, some of these may flag actual bugs in the font such as glyphs mapped to an incorrect codepoint. Please consider reviewing the design and codepoint assignment of these to make sure they are correct.</p>
-<p>The following glyphs do not have the recommended number of contours:</p>
-<pre><code>- Glyph name: bar	Contours detected: 1	Expected: 2
-</code></pre>
-
-                            
-                             [code: contour-count]
-                            
-                            </span>
-                        </li>
-                
-                </ul>
-            </div>
-        </details>
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
     
 
     
@@ -736,20 +475,19 @@ These were the version values found:</p>
     
     <h3>
     
-    Check there are no overlapping path segments
+    Familyname must be unique according to namecheck.fontdata.com
 </h3>
-<div class='check__idlabel'>Check ID: &lt;FontBakeryCheck:overlapping_path_segments&gt;</div>
+<div class='check__idlabel'>Check ID: &lt;FontBakeryCheck:fontdata_namecheck&gt;</div>
 
 
-    <p>Some rasterizers encounter difficulties when rendering glyphs with overlapping path segments.</p>
-<p>A path segment is a section of a path defined by two on-curve points. When two segments share the same coordinates, they are considered overlapping.</p>
+    <p>We need to check names are not already used, and today the best place to check that is <a href="http://namecheck.fontdata.com">http://namecheck.fontdata.com</a></p>
 
 
 
     <ul>
     
         
-            <li>Original proposal: <a href="https://github.com/google/fonts/issues/7594#issuecomment-2401909084">https://github.com/google/fonts/issues/7594#issuecomment-2401909084</a></li>
+            <li>Original proposal: <a href="https://github.com/fonttools/fontbakery/issues/494">https://github.com/fonttools/fontbakery/issues/494</a></li>
         
     
     </ul>
@@ -760,17 +498,52 @@ These were the version values found:</p>
 
     
 
-    
-
 </div>
 
 
+    
+        <details>
+            <summary>
+                💥
+                Prenzao-Bold.ttf
+                
+            </summary>
+            <div>
+                <ul>
+                
+                        <li class='details_item'>
+                            <span class='details_indicator'>
+                            💥 ERROR
+                            </span>
+
+                            <span class='details_text'>
+                            <p>Failed to access: <a href="https://namecheck.fontdata.com/api/?q=Prenzao">https://namecheck.fontdata.com/api/?q=Prenzao</a>.
+This check relies on the external service <a href="http://namecheck.fontdata.com">http://namecheck.fontdata.com</a> via the internet. While the service cannot be reached or does not respond this check is broken.</p>
+<pre><code>	You can exclude this check with the command line option:
+	-x fontdata_namecheck
+
+	Or you can wait until the service is available again.
+	If the problem persists please report this issue at: https://github.com/fonttools/fontbakery/issues
+
+	Original error message:
+	&lt;class 'requests.exceptions.ProxyError'&gt;
+</code></pre>
+
+                            
+                             [code: namecheck-service]
+                            
+                            </span>
+                        </li>
+                
+                </ul>
+            </div>
+        </details>
     
 
     
         <details>
             <summary>
-                ⚠️
+                💥
                 Prenzao-Regular.ttf
                 
             </summary>
@@ -779,37 +552,24 @@ These were the version values found:</p>
                 
                         <li class='details_item'>
                             <span class='details_indicator'>
-                            ⚠️ WARN
+                            💥 ERROR
                             </span>
 
                             <span class='details_text'>
-                            <p>The following glyphs have overlapping path segments:</p>
-<pre><code>* percent (U+0025): L&lt;&lt;460.0,230.0&gt;--&lt;460.0,230.0&gt;&gt; has the same coordinates as a previous segment.
+                            <p>Failed to access: <a href="https://namecheck.fontdata.com/api/?q=Prenzao">https://namecheck.fontdata.com/api/?q=Prenzao</a>.
+This check relies on the external service <a href="http://namecheck.fontdata.com">http://namecheck.fontdata.com</a> via the internet. While the service cannot be reached or does not respond this check is broken.</p>
+<pre><code>	You can exclude this check with the command line option:
+	-x fontdata_namecheck
 
-* percent (U+0025): L&lt;&lt;460.0,106.0&gt;--&lt;460.0,106.0&gt;&gt; has the same coordinates as a previous segment.
+	Or you can wait until the service is available again.
+	If the problem persists please report this issue at: https://github.com/fonttools/fontbakery/issues
 
-* percent (U+0025): L&lt;&lt;177.0,594.0&gt;--&lt;177.0,594.0&gt;&gt; has the same coordinates as a previous segment.
-
-* percent (U+0025): L&lt;&lt;177.0,470.0&gt;--&lt;177.0,470.0&gt;&gt; has the same coordinates as a previous segment.
-
-* percent (U+0025): B&lt;&lt;460.0,230.0&gt;-&lt;460.0,230.0&gt;-&lt;460.0,230.0&gt;&gt; has the same coordinates as a previous segment.
-
-* percent (U+0025): L&lt;&lt;460.0,230.0&gt;--&lt;460.0,230.0&gt;&gt; has the same coordinates as a previous segment.
-
-* percent (U+0025): B&lt;&lt;460.0,230.0&gt;-&lt;460.0,230.0&gt;-&lt;460.0,230.0&gt;&gt; has the same coordinates as a previous segment.
-
-* percent (U+0025): B&lt;&lt;460.0,106.0&gt;-&lt;460.0,106.0&gt;-&lt;460.0,106.0&gt;&gt; has the same coordinates as a previous segment.
-
-* percent (U+0025): L&lt;&lt;460.0,106.0&gt;--&lt;460.0,106.0&gt;&gt; has the same coordinates as a previous segment.
-
-* percent (U+0025): B&lt;&lt;460.0,106.0&gt;-&lt;460.0,106.0&gt;-&lt;460.0,106.0&gt;&gt; has the same coordinates as a previous segment.
-
-* 18 more.
+	Original error message:
+	&lt;class 'requests.exceptions.ProxyError'&gt;
 </code></pre>
-<p>Use -F or --full-lists to disable shortening of long lists.</p>
 
                             
-                             [code: overlapping-path-segments]
+                             [code: namecheck-service]
                             
                             </span>
                         </li>
@@ -820,40 +580,51 @@ These were the version values found:</p>
     
 
     
-        <details>
-            <summary>
-                ⚠️
-                PrenzaoSans-Regular.ttf
-                
-            </summary>
-            <div>
-                <ul>
-                
-                        <li class='details_item'>
-                            <span class='details_indicator'>
-                            ⚠️ WARN
-                            </span>
 
-                            <span class='details_text'>
-                            <p>The following glyphs have overlapping path segments:</p>
-<pre><code>* b (U+0062): L&lt;&lt;62.0,250.0&gt;--&lt;62.0,250.0&gt;&gt; has the same coordinates as a previous segment.
+    
 
-* e (U+0065): L&lt;&lt;37.0,250.0&gt;--&lt;37.0,250.0&gt;&gt; has the same coordinates as a previous segment.
+    
 
-* p (U+0070): L&lt;&lt;62.0,250.0&gt;--&lt;62.0,250.0&gt;&gt; has the same coordinates as a previous segment.
+    
 
-* eacute (U+00E9): L&lt;&lt;37.0,250.0&gt;--&lt;37.0,250.0&gt;&gt; has the same coordinates as a previous segment.
-</code></pre>
+    
 
-                            
-                             [code: overlapping-path-segments]
-                            
-                            </span>
-                        </li>
-                
-                </ul>
-            </div>
-        </details>
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
     
 
     

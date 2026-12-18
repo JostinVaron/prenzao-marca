@@ -271,21 +271,21 @@ you're checking.</p>
         <th>✅ PASS</th>
     </tr>
     <tr>
+        <td>2</td>
         <td>0</td>
         <td>0</td>
         <td>0</td>
-        <td>1</td>
-        <td>150</td>
-        <td>9</td>
-        <td>194</td>
+        <td>100</td>
+        <td>6</td>
+        <td>134</td>
     </tr>
     <tr>
+        <td>1%</td>
         <td>0%</td>
         <td>0%</td>
         <td>0%</td>
-        <td>0%</td>
-        <td>42%</td>
-        <td>3%</td>
+        <td>41%</td>
+        <td>2%</td>
         <td>55%</td>
     </tr>
 </table>
@@ -314,10 +314,36 @@ immediately.
 <p>FontBakery version: 1.1.0</p>
         
             
-                <h2>OpenType Specification Checks</h2>
+        
+            
+        
+            
+                <h2>Universal Profile Checks</h2>
 <span class='section__emoji'>
-    ⚠️⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩
+    💥💥⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩⏩ℹ️ℹ️ℹ️ℹ️
 </span>
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
 
     
 
@@ -340,24 +366,26 @@ immediately.
     
     <h3>
     
-    Make sure all font files have the same version value.
+    Familyname must be unique according to namecheck.fontdata.com
 </h3>
-<div class='check__idlabel'>Check ID: &lt;FontBakeryCheck:opentype/family/equal_font_versions&gt;</div>
+<div class='check__idlabel'>Check ID: &lt;FontBakeryCheck:fontdata_namecheck&gt;</div>
 
 
-    <p>Within a family released at the same time, all members of the family should have the same version number in the head table.</p>
+    <p>We need to check names are not already used, and today the best place to check that is <a href="http://namecheck.fontdata.com">http://namecheck.fontdata.com</a></p>
 
 
 
     <ul>
     
         
-            <li>Original proposal: <a href="https://github.com/fonttools/fontbakery/issues/4829">https://github.com/fonttools/fontbakery/issues/4829</a></li>
+            <li>Original proposal: <a href="https://github.com/fonttools/fontbakery/issues/494">https://github.com/fonttools/fontbakery/issues/494</a></li>
         
     
     </ul>
 
 <div style="background-color:#ee8">
+
+    
 
     
 
@@ -367,9 +395,8 @@ immediately.
     
         <details>
             <summary>
-                ⚠️
-                
-                Family Check
+                💥
+                Prenzao-Bold.otf
                 
             </summary>
             <div>
@@ -377,20 +404,63 @@ immediately.
                 
                         <li class='details_item'>
                             <span class='details_indicator'>
-                            ⚠️ WARN
+                            💥 ERROR
                             </span>
 
                             <span class='details_text'>
-                            <p>Version info differs among font files of the same font project.
-These were the version values found:</p>
-<ul>
-<li>Prenzao-Bold.otf: 2.2010040283203125</li>
-<li>Prenzao-Regular.otf: 2.100006103515625</li>
-<li>PrenzaoSans-Regular.otf: 2.100006103515625</li>
-</ul>
+                            <p>Failed to access: <a href="https://namecheck.fontdata.com/api/?q=Prenzao">https://namecheck.fontdata.com/api/?q=Prenzao</a>.
+This check relies on the external service <a href="http://namecheck.fontdata.com">http://namecheck.fontdata.com</a> via the internet. While the service cannot be reached or does not respond this check is broken.</p>
+<pre><code>	You can exclude this check with the command line option:
+	-x fontdata_namecheck
+
+	Or you can wait until the service is available again.
+	If the problem persists please report this issue at: https://github.com/fonttools/fontbakery/issues
+
+	Original error message:
+	&lt;class 'requests.exceptions.ProxyError'&gt;
+</code></pre>
 
                             
-                             [code: mismatch]
+                             [code: namecheck-service]
+                            
+                            </span>
+                        </li>
+                
+                </ul>
+            </div>
+        </details>
+    
+
+    
+        <details>
+            <summary>
+                💥
+                Prenzao-Regular.otf
+                
+            </summary>
+            <div>
+                <ul>
+                
+                        <li class='details_item'>
+                            <span class='details_indicator'>
+                            💥 ERROR
+                            </span>
+
+                            <span class='details_text'>
+                            <p>Failed to access: <a href="https://namecheck.fontdata.com/api/?q=Prenzao">https://namecheck.fontdata.com/api/?q=Prenzao</a>.
+This check relies on the external service <a href="http://namecheck.fontdata.com">http://namecheck.fontdata.com</a> via the internet. While the service cannot be reached or does not respond this check is broken.</p>
+<pre><code>	You can exclude this check with the command line option:
+	-x fontdata_namecheck
+
+	Or you can wait until the service is available again.
+	If the problem persists please report this issue at: https://github.com/fonttools/fontbakery/issues
+
+	Original error message:
+	&lt;class 'requests.exceptions.ProxyError'&gt;
+</code></pre>
+
+                            
+                             [code: namecheck-service]
                             
                             </span>
                         </li>
@@ -488,10 +558,22 @@ These were the version values found:</p>
 
     
 
-            
-        
-            
-        
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
             
         
     </main>
